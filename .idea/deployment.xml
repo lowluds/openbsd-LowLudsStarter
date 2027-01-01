@@ -40,7 +40,7 @@
       <paths name="8-0-openbsd-xfce-canada (5d5edfa0-f33d-45a3-97fc-028ca1565566)">
         <serverdata>
           <mappings>
-            <mapping local="$PROJECT_DIR$" web="/" />
+            <mapping deploy="/code/LowLudsStarter" local="$PROJECT_DIR$" web="/" />
           </mappings>
         </serverdata>
       </paths>
